@@ -2,7 +2,7 @@
 ## $4   Renesas ForgeFPGA + RP2040  
 https://store.vicharak.in/us/products/shrike-lite 1120 5LUTs, DIP form factor  
 FPGA communications goes through RP2040 and USB to host  
-DIP pins pre-soldered, holes for PMOD pins  
+DIP pins pre-soldered, holes for PMOD pins, no cables  
 ### GitHub Shrike repository  
 https://github.com/vicharak-in/shrike  
 34 examples of varying complexity  
@@ -30,8 +30,8 @@ Can also preprogram an example operation of display board
 
 ### Photos of the two kits   
 #### Shrike Lite board
-<img width="745" height="739" alt="shrike_lite_photo" src="https://github.com/user-attachments/assets/a05e6e38-1975-44b0-81e8-bbfd2751809e" />
+<img width="500" height="500" alt="shrike_lite_photo" src="https://github.com/user-attachments/assets/a05e6e38-1975-44b0-81e8-bbfd2751809e" />
 
-#### Tang Nano 9K board (the lowest cost board with sufficient capabilities)  
+#### Tang Nano 9K board  
 ![Kit_using_Tang-nano-9K_230116](https://user-images.githubusercontent.com/41881860/213339781-b4687948-a9ee-486b-90a1-86a711e054e6.jpeg)
   
